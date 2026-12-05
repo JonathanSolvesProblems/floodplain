@@ -260,6 +260,11 @@
       "checked_at": "2026-12-03T07:42:37+00:00",
       "headline": "openai 3.63.0: none of the 16 working test suites broke",
       "issue": "https://github.com/JonathanSolvesProblems/floodplain/issues/21"
+    },
+    "3.65.0": {
+      "checked_at": "2026-12-05T16:08:17+00:00",
+      "headline": "openai 3.65.0: none of the 16 working test suites broke",
+      "issue": "https://github.com/JonathanSolvesProblems/floodplain/issues/22"
     }
   }
 }
