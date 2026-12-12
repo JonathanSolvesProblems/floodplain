@@ -1,0 +1,24 @@
+{
+  "dependent": "opentelemetry-instrumentation-openai",
+  "version": "0.64.0",
+  "source": {
+    "owner": "traceloop",
+    "repo": "openllmetry",
+    "tag": "v0.64.0",
+    "sha": "3ea98667a10e9a69d4c7eec43f59c31087a39abb",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a26af5-21bb-757b-b771-430461ee42f7', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:53:00 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-bc1ffd4e3c7048f771a4ac9d60b53d97-e48701a342ad3670-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'bc1ffd4e3c7048f771a4ac9d60b53d97'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a26af5-21bb-757b-b771-430461ee42f7', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:53:00 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-bc1ffd4e3c7048f771a4ac9d60b53d97-e48701a342ad3670-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'bc1ffd4e3c7048f771a4ac9d60b53d97'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai; extra == \"instruments\"",
+  "wall_s": 60.2
+}

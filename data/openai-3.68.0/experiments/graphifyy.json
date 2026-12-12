@@ -1,0 +1,24 @@
+{
+  "dependent": "graphifyy",
+  "version": "0.9.129",
+  "source": {
+    "owner": "Graphify-Labs",
+    "repo": "graphify",
+    "tag": "v0.9.129",
+    "sha": "10e7522ede1b4ddd1421bdc6c710988dfe9bc35a",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a26af3-77ef-7133-a736-bfcc9fb20a1d', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:51:30 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-c7541fd2ddf661b27ce872ede0e797a9-120763b7a5fb6c01-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'c7541fd2ddf661b27ce872ede0e797a9'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a26af3-77ef-7133-a736-bfcc9fb20a1d', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:51:30 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-c7541fd2ddf661b27ce872ede0e797a9-120763b7a5fb6c01-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'c7541fd2ddf661b27ce872ede0e797a9'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai; extra == \"kimi\"",
+  "wall_s": 63.1
+}

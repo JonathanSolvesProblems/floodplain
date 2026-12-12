@@ -1,0 +1,24 @@
+{
+  "dependent": "lumibot",
+  "version": "4.6.122",
+  "source": {
+    "owner": "Lumiwealth",
+    "repo": "lumibot",
+    "tag": "v4.6.122",
+    "sha": "afab10d6227d99856ae6d9519d36c77f363d7c8d",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a26af4-5e2f-7028-bbe7-77b4d4cf10dd', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:52:29 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-1b9d8b158dd1b7daec788ef19ae0b287-a81243d1155c80ae-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '1b9d8b158dd1b7daec788ef19ae0b287'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a26af4-5e2f-7028-bbe7-77b4d4cf10dd', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:52:29 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-1b9d8b158dd1b7daec788ef19ae0b287-a81243d1155c80ae-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '1b9d8b158dd1b7daec788ef19ae0b287'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai",
+  "wall_s": 59.8
+}

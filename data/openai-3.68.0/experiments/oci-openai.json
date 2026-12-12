@@ -1,0 +1,24 @@
+{
+  "dependent": "oci-openai",
+  "version": "1.1.0",
+  "source": {
+    "owner": "oracle-samples",
+    "repo": "oci-openai",
+    "tag": "v1.1.0",
+    "sha": "42892c4be9291bbca70e596e18888be67383d034",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a26af4-5e17-75af-9845-c6504449c895', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:52:40 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-1822c8ddd3871988c40b636f4388d319-39370fc7cd3b0553-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '1822c8ddd3871988c40b636f4388d319'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a26af4-5e17-75af-9845-c6504449c895', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:52:40 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-1822c8ddd3871988c40b636f4388d319-39370fc7cd3b0553-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '1822c8ddd3871988c40b636f4388d319'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai>=v1.108.1",
+  "wall_s": 70.3
+}

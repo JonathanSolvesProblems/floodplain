@@ -1,0 +1,24 @@
+{
+  "dependent": "openinference-instrumentation-agno",
+  "version": "1.2.8",
+  "source": {
+    "owner": "Arize-ai",
+    "repo": "openinference",
+    "tag": null,
+    "sha": null,
+    "sdist_url": "https://files.pythonhosted.org/packages/73/da/5467abb9c081004fcbb8ea0174dda1486bf6877701ed434d56373b6b6713/openinference_instrumentation_agno-1.2.8.tar.gz"
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a26af4-99b3-7732-97c5-15e825cb37bf', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:52:30 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-db743cc3b6253e65ede489c98f995bf3-e716a34a381d701d-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'db743cc3b6253e65ede489c98f995bf3'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a26af4-99b3-7732-97c5-15e825cb37bf', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:52:30 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-db743cc3b6253e65ede489c98f995bf3-e716a34a381d701d-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'db743cc3b6253e65ede489c98f995bf3'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai; extra == \"test\"",
+  "wall_s": 33.6
+}

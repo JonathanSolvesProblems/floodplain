@@ -1,0 +1,24 @@
+{
+  "dependent": "openenv-core",
+  "version": "0.3.0",
+  "source": {
+    "owner": "pypi",
+    "repo": "openenv-core",
+    "tag": null,
+    "sha": null,
+    "sdist_url": "https://files.pythonhosted.org/packages/ce/d6/3bebe8afb55fcc3ea9251c4c2dfbab2879e31089bc91a8fe9696e5ce019b/openenv_core-0.3.0.tar.gz"
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a26af4-99cf-75bf-a7ec-408f38da5e28', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:52:30 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-a5e374c818b56b64701d6495fe1d3be1-2592d1479f998abf-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'a5e374c818b56b64701d6495fe1d3be1'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a26af4-99cf-75bf-a7ec-408f38da5e28', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:52:30 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-a5e374c818b56b64701d6495fe1d3be1-2592d1479f998abf-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'a5e374c818b56b64701d6495fe1d3be1'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai>=2.7.2",
+  "wall_s": 53.6
+}

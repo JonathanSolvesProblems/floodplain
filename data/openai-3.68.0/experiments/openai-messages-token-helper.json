@@ -1,0 +1,24 @@
+{
+  "dependent": "openai-messages-token-helper",
+  "version": "0.1.13",
+  "source": {
+    "owner": "pamelafox",
+    "repo": "openai-messages-token-helper",
+    "tag": null,
+    "sha": null,
+    "sdist_url": "https://files.pythonhosted.org/packages/13/b7/3c660423b8812611a01bfe2735ae049e8d20106741fec81d9105d4e59a53/openai_messages_token_helper-0.1.13.tar.gz"
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a26af4-5e1d-739a-abcf-d4821070678c', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:52:15 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-807eeb3b426943b307ba5b63412a5e0a-06ea4cdeb7e24ec0-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '807eeb3b426943b307ba5b63412a5e0a'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a26af4-5e1d-739a-abcf-d4821070678c', method='GET'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:52:15 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-807eeb3b426943b307ba5b63412a5e0a-06ea4cdeb7e24ec0-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '807eeb3b426943b307ba5b63412a5e0a'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai",
+  "wall_s": 39.7
+}

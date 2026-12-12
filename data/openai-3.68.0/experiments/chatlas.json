@@ -1,0 +1,24 @@
+{
+  "dependent": "chatlas",
+  "version": "0.23.0",
+  "source": {
+    "owner": "posit-dev",
+    "repo": "chatlas",
+    "tag": "v0.23.0",
+    "sha": "c21e245100d57c8330f4902d4b9c4a7501746b20",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): factory.nebius.com/sandboxes/v1/instances', method='POST'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:51:09 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-73aced11d48d6beaa8df8e1f4bbe7d19-7ee517d4dd96a64b-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '73aced11d48d6beaa8df8e1f4bbe7d19'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): factory.nebius.com/sandboxes/v1/instances', method='POST'), response=ResponseInfo(headers={'date': 'Sat, 12 Dec 2026 15:51:09 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-73aced11d48d6beaa8df8e1f4bbe7d19-7ee517d4dd96a64b-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '73aced11d48d6beaa8df8e1f4bbe7d19'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai",
+  "wall_s": 42.5
+}
