@@ -1,0 +1,24 @@
+{
+  "dependent": "chonkie",
+  "version": "1.7.0",
+  "source": {
+    "owner": "chonkie-inc",
+    "repo": "chonkie",
+    "tag": "v1.7.0",
+    "sha": "0a6baea1a42c9afe9b3bc31ecb37739e744bb1ec",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a27752-d190-732b-ab6f-4890c2ce5d0f', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:46 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-24923507efc7c59a30182852e2d00b53-f486e41e8fc2f7f8-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '24923507efc7c59a30182852e2d00b53'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a27752-d190-732b-ab6f-4890c2ce5d0f', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:46 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-24923507efc7c59a30182852e2d00b53-f486e41e8fc2f7f8-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '24923507efc7c59a30182852e2d00b53'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai>=1.0.0; extra == \"openai\"",
+  "wall_s": 22.4
+}

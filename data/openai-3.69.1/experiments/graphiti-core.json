@@ -1,0 +1,24 @@
+{
+  "dependent": "graphiti-core",
+  "version": "0.32.1",
+  "source": {
+    "owner": "getzep",
+    "repo": "graphiti",
+    "tag": "v0.32.1",
+    "sha": "b22ae9eb76e7caeb285396f1838c85ef1c35494e",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a27752-cb53-7072-ad46-f8997a4423b0', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:47 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-e0ba38cc32b7ba55eee4aea5d1541c68-cc6ed48a282b4f73-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'e0ba38cc32b7ba55eee4aea5d1541c68'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a27752-cb53-7072-ad46-f8997a4423b0', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:47 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-e0ba38cc32b7ba55eee4aea5d1541c68-cc6ed48a282b4f73-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'e0ba38cc32b7ba55eee4aea5d1541c68'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai>=1.91.0",
+  "wall_s": 23.5
+}

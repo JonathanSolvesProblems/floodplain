@@ -275,6 +275,11 @@
       "checked_at": "2026-12-12T15:53:32+00:00",
       "headline": "openai 3.68.0: no dependent gave a reading",
       "issue": "https://github.com/JonathanSolvesProblems/floodplain/issues/24"
+    },
+    "3.69.1": {
+      "checked_at": "2026-12-15T01:32:41+00:00",
+      "headline": "openai 3.69.1: no dependent gave a reading",
+      "issue": "https://github.com/JonathanSolvesProblems/floodplain/issues/25"
     }
   }
 }

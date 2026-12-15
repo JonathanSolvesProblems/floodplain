@@ -1,0 +1,24 @@
+{
+  "dependent": "vlmrun-hub",
+  "version": "0.1.35",
+  "source": {
+    "owner": "vlm-run",
+    "repo": "vlmrun-hub",
+    "tag": "v0.1.35",
+    "sha": "55b534d87980aaca55fba28a4a6062a58f8f01ab",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a27754-1d7a-7306-8122-c043f983501a', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:32:39 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-b2840548ad19b0539ad03bd8e24e97fd-aa0ac3e0c765b44b-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'b2840548ad19b0539ad03bd8e24e97fd'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a27754-1d7a-7306-8122-c043f983501a', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:32:39 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-b2840548ad19b0539ad03bd8e24e97fd-aa0ac3e0c765b44b-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'b2840548ad19b0539ad03bd8e24e97fd'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai>=1.58.1; extra == \"test\"",
+  "wall_s": 63.3
+}

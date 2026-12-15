@@ -1,0 +1,24 @@
+{
+  "dependent": "inspect-scout",
+  "version": "0.7.1",
+  "source": {
+    "owner": "meridianlabs-ai",
+    "repo": "inspect_scout",
+    "tag": "0.7.1",
+    "sha": "84e1e85945967fc1abe497cf484d0829a2baaed1",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a27753-1b29-772b-b775-f50b5c9da6ac', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:31:16 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-853b46f71a907ceb69d0df73c089b0f7-05b69d40597fc5f6-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '853b46f71a907ceb69d0df73c089b0f7'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a27753-1b29-772b-b775-f50b5c9da6ac', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:31:16 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-853b46f71a907ceb69d0df73c089b0f7-05b69d40597fc5f6-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '853b46f71a907ceb69d0df73c089b0f7'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai>=3.0.0; extra == \"dev\"",
+  "wall_s": 31.0
+}

@@ -1,0 +1,24 @@
+{
+  "dependent": "captum",
+  "version": "0.9.0",
+  "source": {
+    "owner": "pytorch",
+    "repo": "captum",
+    "tag": "v0.9.0",
+    "sha": "255566a66f2c4978b42600d551c548376da09cec",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a27752-db27-71a7-a34a-889eb4f16c39', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:49 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-329af60365abaa7d88859ebfeabc0048-fc06f5dc27680158-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '329af60365abaa7d88859ebfeabc0048'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a27752-db27-71a7-a34a-889eb4f16c39', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:49 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-329af60365abaa7d88859ebfeabc0048-fc06f5dc27680158-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '329af60365abaa7d88859ebfeabc0048'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai; extra == \"optional\"",
+  "wall_s": 25.2
+}

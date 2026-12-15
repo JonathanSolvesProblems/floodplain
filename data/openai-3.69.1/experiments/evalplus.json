@@ -1,0 +1,24 @@
+{
+  "dependent": "evalplus",
+  "version": "0.3.1",
+  "source": {
+    "owner": "evalplus",
+    "repo": "evalplus",
+    "tag": "v0.3.1",
+    "sha": "e5d0ed0bab96280b60b637ec7f15b5e4841b0cb2",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a27752-ce91-744d-9850-66055047e968', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:46 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-fe725c59b01e01f449a2fb2b1aa66f6d-2c913f0cb933e077-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'fe725c59b01e01f449a2fb2b1aa66f6d'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a27752-ce91-744d-9850-66055047e968', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:46 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-fe725c59b01e01f449a2fb2b1aa66f6d-2c913f0cb933e077-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'fe725c59b01e01f449a2fb2b1aa66f6d'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai>=1.11.1",
+  "wall_s": 22.0
+}

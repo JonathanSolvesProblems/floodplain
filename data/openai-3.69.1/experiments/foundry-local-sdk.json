@@ -1,0 +1,24 @@
+{
+  "dependent": "foundry-local-sdk",
+  "version": "2.5.0",
+  "source": {
+    "owner": "microsoft",
+    "repo": "Foundry-Local",
+    "tag": "v2.5.0",
+    "sha": "b67031d25e6abce0ce1b333a3d656eca06a745b5",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): tions/01a27752-c997-7485-8800-1e33e93bd529', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:46 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-c37487d5c25b131244e57ba750815af4-2c1d9a77818a54fd-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'c37487d5c25b131244e57ba750815af4'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): tions/01a27752-c997-7485-8800-1e33e93bd529', method='GET'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:46 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-c37487d5c25b131244e57ba750815af4-2c1d9a77818a54fd-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'c37487d5c25b131244e57ba750815af4'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai>=2.24.0",
+  "wall_s": 21.7
+}

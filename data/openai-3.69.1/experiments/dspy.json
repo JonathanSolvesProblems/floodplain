@@ -1,0 +1,24 @@
+{
+  "dependent": "dspy",
+  "version": "3.5.0",
+  "source": {
+    "owner": "stanfordnlp",
+    "repo": "dspy",
+    "tag": "3.5.0",
+    "sha": "4e9db7a83e71e4c36315a2402ae7ffd0c6493404",
+    "sdist_url": null
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): factory.nebius.com/sandboxes/v1/instances', method='POST'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:45 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-d9fb03f7b7b6596b7116f6ea4875f8d3-9b57512c8bfaf939-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'd9fb03f7b7b6596b7116f6ea4875f8d3'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): factory.nebius.com/sandboxes/v1/instances', method='POST'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:30:45 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-d9fb03f7b7b6596b7116f6ea4875f8d3-9b57512c8bfaf939-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': 'd9fb03f7b7b6596b7116f6ea4875f8d3'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai>=1.66.2; extra == \"openai\"",
+  "wall_s": 21.2
+}

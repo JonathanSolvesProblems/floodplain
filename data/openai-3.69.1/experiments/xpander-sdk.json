@@ -1,0 +1,24 @@
+{
+  "dependent": "xpander-sdk",
+  "version": "2.2.4",
+  "source": {
+    "owner": "pypi",
+    "repo": "xpander-sdk",
+    "tag": null,
+    "sha": null,
+    "sdist_url": "https://files.pythonhosted.org/packages/22/bf/d9ac8a0168fe7352ba866ef983e0dfd2da2031c3e196e56f8a9f3ff58783/xpander_sdk-2.2.4.tar.gz"
+  },
+  "backend": "nebius-sandboxes",
+  "clone_uuid": null,
+  "before": null,
+  "after": null,
+  "control": null,
+  "flaky_excluded": [],
+  "verdict": {
+    "status": "not-run",
+    "reason": "RuntimeError: clone failed (-1): factory.nebius.com/sandboxes/v1/instances', method='POST'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:32:05 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-4e5cbb7345e33dd3a8da6586ac53589f-9ee15eae66f613fc-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '4e5cbb7345e33dd3a8da6586ac53589f'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')"
+  },
+  "error": "RuntimeError: clone failed (-1): factory.nebius.com/sandboxes/v1/instances', method='POST'), response=ResponseInfo(headers={'date': 'Tue, 15 Dec 2026 01:32:05 GMT', 'content-type': 'text/html', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'traceparent': '00-4e5cbb7345e33dd3a8da6586ac53589f-9ee15eae66f613fc-01', 'strict-transport-security': 'max-age=31536000; includeSubDomains', 'x-trace-id': '4e5cbb7345e33dd3a8da6586ac53589f'}), status=502, error='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n<hr><center>nginx</center>\\r\\n</body>\\r\\n</html>\\r\\n')",
+  "requirement": "openai; extra == \"dev\"",
+  "wall_s": 28.7
+}
