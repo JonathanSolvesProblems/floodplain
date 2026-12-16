@@ -280,6 +280,11 @@
       "checked_at": "2026-12-15T01:32:41+00:00",
       "headline": "openai 3.69.1: no dependent gave a reading",
       "issue": "https://github.com/JonathanSolvesProblems/floodplain/issues/25"
+    },
+    "3.70.0": {
+      "checked_at": "2026-12-16T03:03:49+00:00",
+      "headline": "openai 3.70.0: 1 of the 13 working test suites broke",
+      "issue": "https://github.com/JonathanSolvesProblems/floodplain/issues/26"
     }
   }
 }
