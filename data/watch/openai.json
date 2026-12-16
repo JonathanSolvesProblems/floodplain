@@ -285,6 +285,11 @@
       "checked_at": "2026-12-16T03:03:49+00:00",
       "headline": "openai 3.70.0: 1 of the 13 working test suites broke",
       "issue": "https://github.com/JonathanSolvesProblems/floodplain/issues/26"
+    },
+    "3.71.0": {
+      "checked_at": "2026-12-16T17:45:49+00:00",
+      "headline": "openai 3.71.0: none of the 16 working test suites broke",
+      "issue": "https://github.com/JonathanSolvesProblems/floodplain/issues/27"
     }
   }
 }
